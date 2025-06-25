@@ -1,0 +1,241 @@
+{
+  "ECG Machine": {
+    "model": "HeartScan 2000",
+    "description": "A device used to monitor heart activity.",
+    "troubleshooting_guide": [
+      "Check power connection.",
+      "Ensure electrodes are properly placed.",
+      "Restart the machine and try again.",
+      "Refer to the user manual for further assistance."
+    ]
+  },
+  "Ventilator": {
+    "model": "BreathEase 3000",
+    "description": "A machine that helps patients breathe.",
+    "troubleshooting_guide": [
+      "Check oxygen supply connection.",
+      "Ensure tubing is not obstructed.",
+      "Restart the ventilator and observe for errors.",
+      "Contact technical support if the issue persists."
+    ]
+  },
+  "Infusion Pump": {
+    "model": "MediFlow X500",
+    "description": "A pump that delivers fluids into a patient's body.",
+    "troubleshooting_guide": [
+      "Verify the IV line is correctly inserted.",
+      "Check for air bubbles in the tubing.",
+      "Ensure the battery is charged or connected to power.",
+      "Restart the pump and reprogram the settings."
+    ]
+  },
+  "Defibrillator": {
+    "model": "ShockSafe D300",
+    "description": "Delivers a therapeutic dose of electrical energy to the heart.",
+    "troubleshooting_guide": [
+      "Check battery level.",
+      "Inspect electrode pads for damage.",
+      "Ensure pads are properly placed.",
+      "Run self-test mode if available."
+    ]
+  },
+  "Patient Monitor": {
+    "model": "VitalWatch Pro",
+    "description": "Monitors vital signs such as heart rate, blood pressure, and oxygen saturation.",
+    "troubleshooting_guide": [
+      "Ensure sensors are properly attached.",
+      "Check cables for damage.",
+      "Restart monitor and observe for error codes.",
+      "Refer to device manual for calibration steps."
+    ]
+  },
+  "Suction Machine": {
+    "model": "ClearAir 800",
+    "description": "Removes obstructions from a patient’s airway.",
+    "troubleshooting_guide": [
+      "Check suction tubing for blockages.",
+      "Ensure canister is not full.",
+      "Verify machine is receiving power.",
+      "Clean or replace filter as needed."
+    ]
+  },
+  "Nebulizer": {
+    "model": "RespiraCloud N100",
+    "description": "Converts liquid medication into mist for inhalation.",
+    "troubleshooting_guide": [
+      "Clean nebulizer cup and mouthpiece.",
+      "Check compressor function.",
+      "Ensure medication is properly loaded.",
+      "Inspect tubing for leaks or blockages."
+    ]
+  },
+  "Anesthesia Machine": {
+    "model": "SleepGuard A500",
+    "description": "Delivers anesthetic gases and monitors patient breathing.",
+    "troubleshooting_guide": [
+      "Check gas supply lines.",
+      "Verify all valves are functioning.",
+      "Inspect for leaks in breathing circuit.",
+      "Run system check before use."
+    ]
+  },
+  "Dialysis Machine": {
+    "model": "RenalTech D400",
+    "description": "Performs blood filtration for patients with kidney failure.",
+    "troubleshooting_guide": [
+      "Check for kinks in bloodlines.",
+      "Ensure correct dialysate composition.",
+      "Verify pump operation.",
+      "Consult logs for error messages."
+    ]
+  },
+  "X-Ray Machine": {
+    "model": "ImagiRay X200",
+    "description": "Uses radiation to create images of internal structures.",
+    "troubleshooting_guide": [
+      "Check if system is properly warmed up.",
+      "Inspect image sensor connections.",
+      "Verify calibration settings.",
+      "Review error codes on display."
+    ]
+  },
+  "Ultrasound Machine": {
+    "model": "EchoView U900",
+    "description": "Uses high-frequency sound waves to capture internal images.",
+    "troubleshooting_guide": [
+      "Check transducer cable for damage.",
+      "Ensure probe is compatible with machine.",
+      "Update software firmware if available.",
+      "Restart and test with a known good probe."
+    ]
+  },
+  "MRI Scanner": {
+    "model": "MagniScan 7T",
+    "description": "Provides high-resolution imaging using magnetic fields.",
+    "troubleshooting_guide": [
+      "Ensure magnet cooling is functioning.",
+      "Check RF coil connections.",
+      "Verify patient table alignment.",
+      "Run system diagnostics."
+    ]
+  },
+  "CT Scanner": {
+    "model": "ScanPlus CT160",
+    "description": "Creates cross-sectional images of the body using X-rays.",
+    "troubleshooting_guide": [
+      "Check gantry rotation.",
+      "Inspect image artifacts.",
+      "Calibrate system regularly.",
+      "Clean sensor surfaces and fans."
+    ]
+  },
+  "Pulse Oximeter": {
+    "model": "OxyTrack Mini",
+    "description": "Measures oxygen saturation in the blood.",
+    "troubleshooting_guide": [
+      "Clean sensor with alcohol wipe.",
+      "Check for proper finger placement.",
+      "Replace batteries if needed.",
+      "Ensure no nail polish or movement is interfering."
+    ]
+  },
+  "Thermometer": {
+    "model": "ThermoScan E200",
+    "description": "Measures body temperature using infrared or contact methods.",
+    "troubleshooting_guide": [
+      "Clean probe tip.",
+      "Verify proper mode (ear, forehead, etc.).",
+      "Replace or recharge battery.",
+      "Check calibration settings."
+    ]
+  },
+  "Syringe Pump": {
+    "model": "DoseFlow SP20",
+    "description": "Precisely delivers medication from a syringe.",
+    "troubleshooting_guide": [
+      "Ensure syringe is properly loaded.",
+      "Verify volume and rate settings.",
+      "Check for occlusions in tubing.",
+      "Restart and clear all alarms."
+    ]
+  },
+  "CPAP Machine": {
+    "model": "SleepAir CP500",
+    "description": "Provides constant air pressure for sleep apnea treatment.",
+    "troubleshooting_guide": [
+      "Check for air leaks in mask.",
+      "Clean air filter regularly.",
+      "Ensure hose is properly connected.",
+      "Update firmware if required."
+    ]
+  },
+  "Otoscope": {
+    "model": "EarView Classic",
+    "description": "Used for examining the ear canal and eardrum.",
+    "troubleshooting_guide": [
+      "Replace light bulb if dim.",
+      "Check lens for clarity.",
+      "Ensure batteries are fresh.",
+      "Clean tip after every use."
+    ]
+  },
+  "Laryngoscope": {
+    "model": "GlottisLite L20",
+    "description": "Used for viewing the larynx during intubation.",
+    "troubleshooting_guide": [
+      "Verify blade attachment.",
+      "Check battery and light source.",
+      "Clean blade thoroughly.",
+      "Inspect handle for damage."
+    ]
+  },
+  "Blood Pressure Monitor": {
+    "model": "PressCheck BP800",
+    "description": "Measures systolic and diastolic blood pressure.",
+    "troubleshooting_guide": [
+      "Ensure cuff is snug but not too tight.",
+      "Reposition arm at heart level.",
+      "Replace batteries.",
+      "Check tubing for leaks or blockages."
+    ]
+  },
+  "Glucometer": {
+    "model": "GlucoSure Pro",
+    "description": "Measures blood glucose levels.",
+    "troubleshooting_guide": [
+      "Use a new test strip.",
+      "Ensure strip is inserted correctly.",
+      "Check battery level.",
+      "Clean sensor area with soft cloth."
+    ]
+  },
+  "Fetal Doppler": {
+    "model": "BabyBeat FD1",
+    "description": "Detects fetal heartbeat during pregnancy.",
+    "troubleshooting_guide": [
+      "Apply sufficient gel to probe.",
+      "Ensure probe is in correct position.",
+      "Check battery charge.",
+      "Use volume control to improve audibility."
+    ]
+  },
+  "test": {
+    "model": "test",
+    "description": "testing",
+    "troubleshooting_guide": [
+      "testing 01",
+      "testing 02",
+      "testing 03"
+    ],
+    "last_updated": "2025-06-25T16:32:51.273354"
+  },
+  "test2": {
+    "model": "test2",
+    "description": "testing2",
+    "troubleshooting_guide": [
+      "testing",
+      "testing",
+      "testing"
+    ]
+  }
+}
