@@ -52,7 +52,7 @@ export default function DeviceList() {
                 View Details
               </button>
               <button
-                className="bg-green-600 text-white px-3 py-1 rounded"
+                className="bg-blue-600 text-white px-3 py-1 rounded"
                 onClick={() => setMode('troubleshoot')}
               >
                 Standard Troubleshooting

@@ -1,12 +1,28 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import DeviceList from '@/components/deviceList'
 import AddDeviceForm from '@/components/deviceform'
+import { useRouter } from 'next/navigation'
+
 
 export default function Dashboard() {
+
+  const router = useRouter()
   const [issue, setIssue] = useState('')
   const [result, setResult] = useState('')
 
+  useEffect(() => {
+    const authed = localStorage.getItem('auth')
+    if (authed !== '1') {
+      router.push('/login')
+    }
+  }, [])
+
+  const handleLogout = () => {
+    localStorage.removeItem('auth')
+    router.push('/login')
+  }
+  
   const handleSubmit = async () => {
     const res = await fetch('/api/assist', {
       method: 'POST',
@@ -19,7 +35,12 @@ export default function Dashboard() {
 
   return (
     <main className="p-6 max-w-3xl mx-auto">
-      <h1 className="text-2xl font-bold mb-4">Welcome To Medical Devices Assistance</h1>
+      <div className="flex justify-between items-center mb-6">
+        <h1 className="text-2xl font-bold">Welcome To Medical Devices Assistance Dashboard</h1>
+        <button onClick={handleLogout} className="text-red-600 hover:underline">
+          Logout
+        </button>
+      </div>
       <DeviceList />
       <AddDeviceForm />
       <hr className="my-6" />
