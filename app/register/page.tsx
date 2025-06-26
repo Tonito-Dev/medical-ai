@@ -29,7 +29,14 @@ export default function RegisterPage() {
 
   return (
     <main className="min-h-screen flex items-center justify-center bg-gray-100 text-black">
-      <form onSubmit={handleRegister} className="bg-white p-6 rounded shadow-md w-full max-w-sm">
+      
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: "url('/bg02.jpg')" }}
+      />
+      <div className="absolute inset-0 bg-black opacity-60" />
+      
+      <form onSubmit={handleRegister} className="relative z-10 bg-white p-6 rounded shadow-md w-full max-w-sm opacity-80">
         <h1 className="text-xl font-bold mb-4">Register</h1>
 
         <input
@@ -52,7 +59,7 @@ export default function RegisterPage() {
 
         {error && <p className="text-red-600 text-sm mb-2">{error}</p>}
 
-        <button className="bg-blue-600 text-white w-full py-2 rounded">
+        <button className="bg-sky-950 text-gray-200 w-full py-2 rounded">
           Register
         </button>
       </form>

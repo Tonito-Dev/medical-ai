@@ -34,37 +34,42 @@ export default function Dashboard() {
   }
 
   return (
-    <main className="p-6 max-w-3xl mx-auto">
-      <div className="flex justify-between items-center mb-6">
-        <h1 className="text-2xl font-bold">Welcome To Medical Devices Assistance Dashboard</h1>
-        <button onClick={handleLogout} className="text-red-600 hover:underline">
-          Logout
-        </button>
-      </div>
-      <DeviceList />
-      <AddDeviceForm />
-      <hr className="my-6" />
-      <h1 className="text-2xl font-bold mb-4">AI Troubleshooter</h1>
-      <input
-        value={issue}
-        onChange={(e) => setIssue(e.target.value)}
-        className="border px-3 py-2 w-full mb-4"
-        placeholder="Describe the issue..."
-      />
-      <button onClick={handleSubmit} className="bg-blue-600 text-white px-4 py-2 rounded">
-        Troubleshoot
-      </button>
-
-      {result && (
-        <div className="mt-6">
-          <h2 className="font-semibold mb-2">Solution:</h2>
-          <div className="bg-black border border-black rounded p-4 shadow-md 
-                    max-h-[300px] overflow-y-auto overflow-x-hidden 
-                    whitespace-pre-wrap text-sm text-white w-full">
-            {result}
+    <main className="min-h-screen bg-fixed bg-cover bg-center"
+      style={{ backgroundImage: "url('/bg02.jpg')" }}>
+      <div className="min-h-screen bg-opacity-60 p-6">
+        <div className="max-w-4xl mx-auto shadow-lg rounded p-6">
+          <div className="flex justify-between items-center mb-6">
+            <h1 className="text-2xl font-bold text-gray-500">AI Medical Assistance Dashboard</h1>
+            <button onClick={handleLogout} className="bg-gray-200 text-red-600 px-4 py-2 hover:underline rounded">
+              Logout
+            </button>
           </div>
+          <DeviceList />
+          <AddDeviceForm />
+          <hr className="my-6" />
+          <h1 className="text-2xl font-bold mb-4">AI Troubleshooter</h1>
+          <input
+            value={issue}
+            onChange={(e) => setIssue(e.target.value)}
+            className="border px-3 py-2 w-full mb-4"
+            placeholder="Describe the issue..."
+          />
+          <button onClick={handleSubmit} className="bg-sky-950 text-gray-200 px-4 py-2 rounded">
+            Troubleshoot
+          </button>
+
+          {result && (
+            <div className="mt-6">
+              <h2 className="font-semibold mb-2">Solution:</h2>
+              <div className="bg-transparent border rounded p-4 shadow-md 
+                        max-h-[300px] overflow-y-auto overflow-x-hidden 
+                        whitespace-pre-wrap text-sm text-gray-300 font-semibold w-full">
+                {result}
+              </div>
+            </div>
+          )}
         </div>
-      )}
+      </div>
     </main>
   )
 }

@@ -19,17 +19,17 @@ export default function DeviceList() {
   }
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 ">
       {/* Scrollable device list */}
         <h2 className="text-lg font-semibold mb-2">Devices</h2>
-        <div className="max-h-[300px] overflow-y-auto border rounded p-2 bg-white shadow-sm text-black">
+        <div className="max-h-[300px] overflow-y-auto border rounded p-2 bg-transparent shadow-sm text-gray-200">
           <ul className="space-y-2">
             {devices.map((device, i) => (
               <li
                 key={i}
                 onClick={() => handleSelect(device)}
-                className={`p-2 border rounded cursor-pointer hover:bg-blue-50 ${
-                  selected?.name === device.name ? 'bg-blue-100' : ''
+                className={`p-2 rounded cursor-pointer hover:bg-neutral-500 ${
+                  selected?.name === device.name ? 'bg-neutral-700' : ''
                 }`}
               >
                 {device.name}
@@ -46,13 +46,13 @@ export default function DeviceList() {
             <h3 className="text-lg font-semibold mb-2">{selected.name}</h3>
             <div className="space-x-2 mb-3">
               <button
-                className="bg-blue-600 text-white px-3 py-1 rounded"
+                className="bg-sky-950 text-gray-200 px-3 py-1 rounded"
                 onClick={() => setMode('detail')}
               >
                 View Details
               </button>
               <button
-                className="bg-blue-600 text-white px-3 py-1 rounded"
+                className="bg-sky-950 text-gray-200 px-3 py-1 rounded"
                 onClick={() => setMode('troubleshoot')}
               >
                 Standard Troubleshooting
@@ -60,14 +60,14 @@ export default function DeviceList() {
             </div>
 
             {mode === 'detail' && (
-              <div className="bg-gray-100 p-4 rounded text-sm shadow-inner text-black">
+              <div className="bg-transparent p-4 border rounded text-sm font-semibold shadow-inner text-gray-200">
                 <p><strong>Model:</strong> {selected.model}</p>
                 <p className="mt-2">{selected.description}</p>
               </div>
             )}
 
             {mode === 'troubleshoot' && (
-              <div className="bg-gray-100 p-4 rounded text-sm shadow-inner text-black">
+              <div className="bg-transparent p-4 border rounded text-sm font-semibold shadow-inner text-gray-200">
                 <p className="font-semibold mb-1">Steps:</p>
                 <ul className="list-disc pl-5">
                   {selected.troubleshooting.map((step, i) => (

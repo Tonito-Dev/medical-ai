@@ -21,6 +21,7 @@
 
 body {
   background: var(--background);
+  background-repeat: no-repeat;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }

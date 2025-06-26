@@ -41,12 +41,13 @@ export default function AddDeviceForm() {
 
   return (
     <div className="mt-6">
-      <button onClick={() => setOpen(true)} className="bg-blue-700 text-white px-4 py-2 rounded">
+      <button onClick={() => setOpen(true)} className="bg-sky-950 text-gray-200 px-4 py-2 rounded">
         + Add Device
       </button>
 
       {open && (
-        <div className="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50">
+        <div className="fixed inset-0 bg-opacity-40 flex items-center justify-center z-50"
+          style={{ backgroundImage: "url('/bg02.jpg')" }}>
           <div className="bg-white p-6 rounded shadow-lg w-[90%] max-w-lg text-black">
             <h2 className="text-lg font-bold mb-4">Add New Device</h2>
             <form onSubmit={handleSubmit} className="space-y-3">
@@ -81,10 +82,10 @@ export default function AddDeviceForm() {
                 className="w-full border px-3 py-2 rounded"
               />
               <div className="flex justify-end space-x-2">
-                <button type="submit" className="bg-green-600 text-white px-4 py-2 rounded">
+                <button type="submit" className="bg-sky-950 text-gray-200 px-4 py-2 rounded">
                   Save
                 </button>
-                <button onClick={() => setOpen(false)} className="text-gray-600 px-4 py-2">
+                <button onClick={() => setOpen(false)} className="bg-red-600 text-gray-200 px-4 py-2 rounded">
                   Cancel
                 </button>
               </div>
