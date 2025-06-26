@@ -43,7 +43,6 @@ export default function DeviceList() {
       <div className="flex-1">
         {selected ? (
           <>
-            <h3 className="text-lg font-semibold mb-2">{selected.name}</h3>
             <div className="space-x-2 mb-3">
               <button
                 className="bg-sky-950 text-gray-200 px-3 py-1 rounded"
@@ -78,7 +77,7 @@ export default function DeviceList() {
             )}
           </>
         ) : (
-          <p className="text-gray-500 mt-4">Select a device to view details or troubleshoot.</p>
+          <p className="text-gray-300 mt-4">Select a device to view details or troubleshoot.</p>
         )}
       </div>
     </div>
